@@ -18,7 +18,9 @@ A multi-stage semantic ranking pipeline built for the Redrob Intelligent Candida
    source venv/bin/activate  # On Windows use: venv\Scripts\activate
 
 3. Install dependencies:
-    pip install -r requirements.txt
+   ```bash
+   pip install -r requirements.txt
 
 4. Run the matching pipeline script to compile submission rankings:   
-    python src/match_engine.py
+   ```bash
+   python src/match_engine.py
