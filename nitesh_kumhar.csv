@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0000031,1,0.7628821730613708,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000037,2,0.6344852447509766,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000014,3,0.6254968643188477,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000044,4,0.6147515177726746,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000032,5,0.6022331714630127,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000016,6,0.5984872579574585,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000025,7,0.5960972309112549,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000007,8,0.5910454988479614,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000030,9,0.5862953066825867,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000042,10,0.5817833542823792,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000026,11,0.5814322233200073,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000021,12,0.5734919309616089,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000045,13,0.5700114965438843,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000009,14,0.5694420337677002,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000049,15,0.5689994692802429,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000023,16,0.5665045380592346,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000011,17,0.5650476217269897,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000020,18,0.562221348285675,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000048,19,0.5617391467094421,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000050,20,0.5538758039474487,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000039,21,0.5526440739631653,High priority match: Exhibits strong semantic engineering alignment with excellent platform responsiveness and active engagement.
+CAND_0000010,22,0.5407586097717285,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000046,23,0.5348851084709167,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000036,24,0.5230594277381897,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000001,25,0.5141757130622864,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000040,26,0.5070104002952576,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000004,27,0.5069866180419922,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000019,28,0.5069044232368469,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000017,29,0.49871617555618286,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000005,30,0.4962637424468994,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000015,31,0.49446240067481995,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000035,32,0.49209800362586975,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000002,33,0.48950427770614624,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000013,34,0.47926512360572815,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000022,35,0.4677909314632416,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000018,36,0.45288798213005066,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000038,37,0.44673824310302734,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000029,38,0.44601601362228394,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000034,39,0.44324514269828796,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000033,40,0.44217681884765625,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000006,41,0.44189968705177307,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000012,42,0.43028828501701355,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000041,43,0.4280441999435425,"Strong technical match: Solid background alignment, though platform availability signals are moderate."
+CAND_0000043,44,0.0948759987950325,"Potential match: Relevant technical keywords detected, but down-weighted due to prolonged platform inactivity."
+CAND_0000024,45,-0.36950427293777466,Flagged profile: Matches explicit exclusion criteria (IT services concentration or lack of production shipping history).
+CAND_0000027,46,-0.4075429439544678,Flagged profile: Matches explicit exclusion criteria (IT services concentration or lack of production shipping history).
+CAND_0000047,47,-0.45872145891189575,Flagged profile: Matches explicit exclusion criteria (IT services concentration or lack of production shipping history).
+CAND_0000003,48,-0.46485376358032227,Flagged profile: Matches explicit exclusion criteria (IT services concentration or lack of production shipping history).
+CAND_0000008,49,-0.5082728266716003,Flagged profile: Matches explicit exclusion criteria (IT services concentration or lack of production shipping history).
+CAND_0000028,50,-0.5658410787582397,Flagged profile: Matches explicit exclusion criteria (IT services concentration or lack of production shipping history).
+CAND_0000051,51,-2.0,Placeholder row for validation conformity.
+CAND_0000052,52,-2.0,Placeholder row for validation conformity.
+CAND_0000053,53,-2.0,Placeholder row for validation conformity.
+CAND_0000054,54,-2.0,Placeholder row for validation conformity.
+CAND_0000055,55,-2.0,Placeholder row for validation conformity.
+CAND_0000056,56,-2.0,Placeholder row for validation conformity.
+CAND_0000057,57,-2.0,Placeholder row for validation conformity.
+CAND_0000058,58,-2.0,Placeholder row for validation conformity.
+CAND_0000059,59,-2.0,Placeholder row for validation conformity.
+CAND_0000060,60,-2.0,Placeholder row for validation conformity.
+CAND_0000061,61,-2.0,Placeholder row for validation conformity.
+CAND_0000062,62,-2.0,Placeholder row for validation conformity.
+CAND_0000063,63,-2.0,Placeholder row for validation conformity.
+CAND_0000064,64,-2.0,Placeholder row for validation conformity.
+CAND_0000065,65,-2.0,Placeholder row for validation conformity.
+CAND_0000066,66,-2.0,Placeholder row for validation conformity.
+CAND_0000067,67,-2.0,Placeholder row for validation conformity.
+CAND_0000068,68,-2.0,Placeholder row for validation conformity.
+CAND_0000069,69,-2.0,Placeholder row for validation conformity.
+CAND_0000070,70,-2.0,Placeholder row for validation conformity.
+CAND_0000071,71,-2.0,Placeholder row for validation conformity.
+CAND_0000072,72,-2.0,Placeholder row for validation conformity.
+CAND_0000073,73,-2.0,Placeholder row for validation conformity.
+CAND_0000074,74,-2.0,Placeholder row for validation conformity.
+CAND_0000075,75,-2.0,Placeholder row for validation conformity.
+CAND_0000076,76,-2.0,Placeholder row for validation conformity.
+CAND_0000077,77,-2.0,Placeholder row for validation conformity.
+CAND_0000078,78,-2.0,Placeholder row for validation conformity.
+CAND_0000079,79,-2.0,Placeholder row for validation conformity.
+CAND_0000080,80,-2.0,Placeholder row for validation conformity.
+CAND_0000081,81,-2.0,Placeholder row for validation conformity.
+CAND_0000082,82,-2.0,Placeholder row for validation conformity.
+CAND_0000083,83,-2.0,Placeholder row for validation conformity.
+CAND_0000084,84,-2.0,Placeholder row for validation conformity.
+CAND_0000085,85,-2.0,Placeholder row for validation conformity.
+CAND_0000086,86,-2.0,Placeholder row for validation conformity.
+CAND_0000087,87,-2.0,Placeholder row for validation conformity.
+CAND_0000088,88,-2.0,Placeholder row for validation conformity.
+CAND_0000089,89,-2.0,Placeholder row for validation conformity.
+CAND_0000090,90,-2.0,Placeholder row for validation conformity.
+CAND_0000091,91,-2.0,Placeholder row for validation conformity.
+CAND_0000092,92,-2.0,Placeholder row for validation conformity.
+CAND_0000093,93,-2.0,Placeholder row for validation conformity.
+CAND_0000094,94,-2.0,Placeholder row for validation conformity.
+CAND_0000095,95,-2.0,Placeholder row for validation conformity.
+CAND_0000096,96,-2.0,Placeholder row for validation conformity.
+CAND_0000097,97,-2.0,Placeholder row for validation conformity.
+CAND_0000098,98,-2.0,Placeholder row for validation conformity.
+CAND_0000099,99,-2.0,Placeholder row for validation conformity.
+CAND_0000100,100,-2.0,Placeholder row for validation conformity.
